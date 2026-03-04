@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Engagement Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Cormorant Garamond', serif;
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+/* SECTION */
+
+.section{
+width:100%;
+height:100vh;
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+padding:30px;
+}
+
+/* HERO */
+
+.hero{
+background-image:url("firstImage2.jpg");
+}
+
+.hero h1{
+font-family:'Cinzel', serif;
+font-size:38px;
+letter-spacing:6px;
+color:white;
+position:absolute;
+top:10%;
+left:50%;
+transform:translate(-50%,40px);
+opacity:0;
+transition:1.5s;
+}
+
+/* VIDEO PAGE */
+
+.door{
+background-image:url("secondImage.jpg");
+}
+
+/* CENTER VIDEO */
+
+.video-container{
+width:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* VIDEO FRAME */
+
+.video-frame{
+position:relative;
+border-radius:20px;
+overflow:hidden;
+
+box-shadow:
+0 25px 60px rgba(0,0,0,0.6),
+0 0 25px rgba(212,175,55,0.4);
+}
+
+/* VIDEO SIZE */
+
+.video-frame video{
+width:320px;
+max-width:90vw;
+height:auto;
+display:block;
+cursor:pointer;
+}
+
+/* PLAY BUTTON */
+
+.play-btn{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:70px;
+height:70px;
+border-radius:50%;
+background:rgba(0,0,0,0.6);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:28px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.play-btn:hover{
+background:rgba(0,0,0,0.8);
+}
+
+/* YELLOW PAGE */
+
+.yellow{
+background-image:url("thidImage2.jpg");
+}
+
+.yellow-content{
+margin-top:-60px;
+}
+
+.yellow h2{
+font-family:'Playfair Display', serif;
+font-size:30px;
+color:#8c5f00;
+margin-bottom:25px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.yellow p{
+font-size:22px;
+margin:12px 0;
+color:#3a2a00;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:18px 40px;
+border-radius:40px;
+font-size:20px;
+text-decoration:none;
+letter-spacing:1px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.btn-gold{
+background:linear-gradient(45deg,#d4af37,#f9e27d,#c5a100);
+color:black;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.btn-outline{
+margin-top:35px;
+border:2px solid #8c5f00;
+color:#8c5f00;
+}
+
+/* SCROLL REVEAL */
+
+.show{
+opacity:1 !important;
+transform:translate(-50%,0) !important;
+}
+
+.showY{
+opacity:1 !important;
+transform:translateY(0) !important;
+}
+
+/* FLOAT BUTTON */
+
+.float-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:linear-gradient(45deg,#d4af37,#f9e27d,#c5a100);
+color:black;
+padding:15px 22px;
+border-radius:50px;
+font-size:18px;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+z-index:999;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<section class="section hero">
+
+<h1 class="revealX">ENGAGEMENT CEREMONY</h1>
+
+</section>
+
+
+<!-- PAGE 2 VIDEO -->
+
+<section class="section door">
+
+<div class="video-container revealY">
+
+<div class="video-frame">
+
+<video id="inviteVideo" onclick="toggleVideo()">
+
+<source src="engagementVideo.mp4" type="video/mp4">
+
+</video>
+
+<div class="play-btn" id="playButton" onclick="toggleVideo()">▶</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="section yellow">
+
+<div class="yellow-content">
+
+<h2 class="revealY">You are cordially invited to the engagement</h2>
+
+<p class="revealY"><strong>30th April, 2026</strong></p>
+
+<p class="revealY"><strong>12 PM</strong></p>
+
+<a class="btn btn-gold revealY"
+href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Engagement+Ceremony&dates=20260430T063000Z/20260430T083000Z&location=Sri+Saradha+Mahal"
+target="_blank">
+
+Add to Calendar
+
+</a>
+
+<p class="revealY" style="margin-top:35px;">
+
+<strong>Sri Saradha Mahal</strong><br>
+Kachapeswarar Kovil Backside
+
+</p>
+
+<a class="btn btn-outline revealY"
+href="https://maps.google.com/?q=Sri+Saradha+Mahal"
+target="_blank">
+
+View Location
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- FLOAT BUTTON -->
+
+<a href="#" class="float-btn">↑</a>
+
+
+<script>
+
+/* VIDEO PLAY / PAUSE */
+
+function toggleVideo(){
+
+let video=document.getElementById("inviteVideo");
+let playBtn=document.getElementById("playButton");
+
+if(video.paused){
+
+video.play();
+playBtn.style.display="none";
+
+}else{
+
+video.pause();
+playBtn.style.display="flex";
+
+}
+
+}
+
+
+/* SCROLL REVEAL */
+
+function revealOnScroll(){
+
+let revealX=document.querySelectorAll(".revealX");
+let revealY=document.querySelectorAll(".revealY");
+
+let trigger=window.innerHeight*0.85;
+
+revealX.forEach(el=>{
+
+let top=el.getBoundingClientRect().top;
+
+if(top<trigger){
+
+el.classList.add("show");
+
+}
+
+});
+
+revealY.forEach(el=>{
+
+let top=el.getBoundingClientRect().top;
+
+if(top<trigger){
+
+el.classList.add("showY");
+
+}
+
+});
+
+}
+
+window.addEventListener("scroll",revealOnScroll);
+window.addEventListener("load",revealOnScroll);
+
+</script>
+
+</body>
+</html>
